@@ -47,9 +47,9 @@ class ListeContactsFragment : Fragment() {
             onCallClick = { contact ->
                 if (contact.telephone.isNotEmpty()) {
                     val intent = Intent(Intent.ACTION_DIAL, Uri.parse("tel:${contact.telephone}"))
-                    if (intent.resolveActivity(requireActivity().packageManager) != null) {
+                    try {
                         startActivity(intent)
-                    } else {
+                    } catch (e: Exception) {
                         android.widget.Toast.makeText(requireContext(), getString(R.string.erreur_pas_app), android.widget.Toast.LENGTH_SHORT).show()
                     }
                 } else {

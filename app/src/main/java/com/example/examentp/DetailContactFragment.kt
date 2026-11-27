@@ -170,9 +170,9 @@ class DetailContactFragment : Fragment() {
             val tel = etTelephone.text.toString().trim()
             if (tel.isNotEmpty()) {
                 val intent = Intent(Intent.ACTION_DIAL, Uri.parse("tel:$tel"))
-                if (intent.resolveActivity(requireActivity().packageManager) != null) {
+                try {
                     startActivity(intent)
-                } else {
+                } catch (e: Exception) {
                     Toast.makeText(requireContext(), getString(R.string.erreur_pas_app), Toast.LENGTH_SHORT).show()
                 }
             } else {
@@ -184,9 +184,9 @@ class DetailContactFragment : Fragment() {
             val email = etEmail.text.toString().trim()
             if (email.isNotEmpty()) {
                 val intent = Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:$email"))
-                if (intent.resolveActivity(requireActivity().packageManager) != null) {
+                try {
                     startActivity(intent)
-                } else {
+                } catch (e: Exception) {
                     Toast.makeText(requireContext(), getString(R.string.erreur_pas_app), Toast.LENGTH_SHORT).show()
                 }
             } else {
