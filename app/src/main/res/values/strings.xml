@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Contacts</string>
+    <string name="hint_search">Rechercher un contact...</string>
+
+    <string name="camera">Caméra</string>
+    <string name="galerie">Galerie</string>
+    <string name="hint_nom">Nom *</string>
+    <string name="hint_prenom">Prénom *</string>
+    <string name="hint_telephone">Téléphone *</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_latitude">Latitude</string>
+    <string name="hint_longitude">Longitude</string>
+
+    <string name="voir_carte">Voir sur la carte</string>
+    <string name="appeler">Appeler</string>
+    <string name="envoyer_email">Envoyer Email</string>
+    <string name="sauvegarder">Sauvegarder</string>
+    <string name="annuler">Annuler</string>
+    <string name="supprimer">Supprimer</string>
+
+    <string name="titre_parametres">Paramètres</string>
+    <string name="pref_apparence">Apparence</string>
+    <string name="pref_taille_police">Taille de police</string>
+    <string name="pref_couleur">Couleur préférée</string>
+    <string name="pref_comportement">Comportement</string>
+    <string name="pref_bouton_appel">Bouton Appel</string>
+    <string name="pref_bouton_appel_desc">Afficher un bouton appeler dans la liste</string>
+
+    <string name="erreur_saisie_obligatoire">Nom, Prénom et Téléphone sont obligatoires</string>
+    <string name="erreur_coordonnees">Coordonnées invalides</string>
+    <string name="erreur_pas_app">Aucune application trouvée pour effectuer cette action.</string>
+    <string name="erreur_numero_vide">Le numéro est vide.</string>
+    <string name="erreur_email_vide">L\'adresse email est vide.</string>
+    <string name="confirmer_suppression_titre">Supprimer le contact</string>
+    <string name="confirmer_suppression_msg">Êtes-vous sûr de vouloir supprimer ce contact ?</string>
+    <string name="oui">Oui</string>
+    <string name="non">Non</string>
+
+    <string name="desc_photo">Photo du contact</string>
+    <string name="desc_add">Ajouter un contact</string>
+</resources>

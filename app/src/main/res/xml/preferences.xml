@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.PreferenceCategory app:title="@string/pref_apparence">
+        <androidx.preference.ListPreference
+            app:key="taille_police"
+            app:title="@string/pref_taille_police"
+            app:entries="@array/taille_police_entries"
+            app:entryValues="@array/taille_police_values"
+            app:defaultValue="16"
+            app:useSimpleSummaryProvider="true" />
+
+        <androidx.preference.ListPreference
+            app:key="couleur_preferee"
+            app:title="@string/pref_couleur"
+            app:entries="@array/couleur_preferee_entries"
+            app:entryValues="@array/couleur_preferee_values"
+            app:defaultValue="#000000"
+            app:useSimpleSummaryProvider="true" />
+    </androidx.preference.PreferenceCategory>
+
+    <androidx.preference.PreferenceCategory app:title="@string/pref_comportement">
+        <androidx.preference.SwitchPreferenceCompat
+            app:key="appel_depuis_liste"
+            app:title="@string/pref_bouton_appel"
+            app:summary="@string/pref_bouton_appel_desc"
+            app:defaultValue="false" />
+    </androidx.preference.PreferenceCategory>
+</androidx.preference.PreferenceScreen>
